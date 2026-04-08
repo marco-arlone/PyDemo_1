@@ -1,0 +1,4 @@
+ui_*.*
+
+/.qtcreator/
+/__pycache__/

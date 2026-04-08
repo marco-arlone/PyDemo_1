@@ -1,0 +1,5 @@
+[project]
+name = "PyDemo_1"
+
+[tool.pyside6-project]
+files = ["maindialog.py", "maindialog.ui"]
